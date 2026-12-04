@@ -217,4 +217,503 @@
       border-top: 4px solid var(--green);
       border-radius: 20px;
       padding: 24px;
-      box-shadow:
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .profile-card img {
+      width: 190px;
+      height: 190px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 16px;
+      margin: 0 auto 16px;
+      display: block;
+      border: 3px solid var(--blue-soft);
+    }
+
+    .profile-card h2 {
+      font-size: 1.15rem;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .profile-card .role {
+      font-size: 0.9rem;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .profile-card .location {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--blue);
+      background: var(--blue-tint);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 0;
+      background: #ffffff;
+    }
+
+    section.alt-bg {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 40px;
+    }
+
+    .section-tag {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      color: var(--ink);
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    /* 3-Column Pillars */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: var(--green-dark);
+      margin-bottom: 12px;
+    }
+
+    .card ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .card ul li::before {
+      content: "✓ ";
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    /* Interactive Sample Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .tab-btn.active {
+      background: var(--green);
+      color: #ffffff;
+      border-color: var(--green);
+    }
+
+    .sample-panel {
+      display: none;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .sample-panel.active {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .sample-box {
+      background: var(--surface-alt);
+      border: 1px dashed #6ee7b7;
+      border-radius: 12px;
+      padding: 18px;
+      font-size: 0.9rem;
+    }
+
+    .sample-box.blue-box {
+      background: var(--blue-tint);
+      border-color: #7dd3fc;
+    }
+
+    .sample-box h4 {
+      color: var(--ink);
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-top: 8px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--green-dark);
+      font-weight: 700;
+    }
+
+    /* Credentials & Tools */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      background: var(--surface-alt);
+      color: var(--green-dark);
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #a7f3d0;
+    }
+
+    .pill.blue {
+      background: var(--blue-tint);
+      color: var(--blue);
+      border-color: #bae6fd;
+    }
+
+    /* Contact */
+    .contact-box {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 65%, var(--blue) 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .contact-box p {
+      color: #ecfdf5;
+      margin: 10px 0 20px;
+    }
+
+    .contact-info {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 14px;
+      padding: 20px;
+      display: grid;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .sample-panel.active, .two-col, .contact-box {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        Shekhinah Aballe, RN
+      </a>
+      <nav class="nav-links">
+        <a href="#capabilities">Executive Support</a>
+        <a href="#samples">Sample Workflows</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Book Discovery Call</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Medical Executive Assistant · Registered Nurse · Digital Operations</span>
+        <h1>Dedicated <span>Medical Executive Assistant</span> for Busy Clinicians & Health Leaders</h1>
+        <p>
+          I’m <strong>Shekhinah Fernandez Aballe, RN</strong>—a <em>Cum Laude</em> BSN graduate and active Emergency Room Nurse looking to serve as an <strong>Executive Assistant to a medical client</strong>. I pair clinical fluency and doctor’s order/medication transcription with billing workflows, school accounting precision, social media management, and GoHighLevel systems.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Hire Me as Your Medical EA</a>
+          <a href="#samples" class="btn btn-secondary">View Sample Workflows</a>
+        </div>
+        <div class="quick-stats">
+          <div class="stat">
+            <strong>Medical EA Focus</strong>
+            <span>Physician & Clinic Support</span>
+          </div>
+          <div class="stat">
+            <strong>ER RN (Jan 2025–Present)</strong>
+            <span>Davao del Sur Provincial Hospital</span>
+          </div>
+          <div class="stat">
+            <strong>BSN Cum Laude</strong>
+            <span>92% GPA · PRC RN</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-card">
+        <img src="photo.jpg" alt="Shekhinah Fernandez Aballe, RN" />
+        <h2>Shekhinah Fernandez Aballe, RN</h2>
+        <div class="role">Medical Executive Assistant & ER RN</div>
+        <div class="location">Digos City, Davao del Sur, Philippines</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capabilities" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Medical Executive Support</span>
+        <h2>How I Act as a Right-Hand Assistant for a Medical Client</h2>
+        <p>From clinical documentation and patient follow-ups to financial tracking and digital systems—so your medical practice runs smoothly.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Executive & Clinical Admin</h3>
+          <ul>
+            <li>Right-hand support for physicians, clinic founders & medical executives</li>
+            <li>Doctor’s order & medication transcription with clinical accuracy</li>
+            <li>Medical billing workflow coordination & clean documentation</li>
+            <li>Active ER RN experience in rapid triage, assessment, IV & med administration</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Accounting & Recordkeeping</h3>
+          <ul>
+            <li>School accounting experience tracking ledgers, balances & financial logs</li>
+            <li>Organized Word & Excel spreadsheets for daily/monthly tracking</li>
+            <li>High attention to detail and audit-ready documentation habits</li>
+            <li>Reliable follow-through on schedules, tasks & priorities</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Social Media & GoHighLevel</h3>
+          <ul>
+            <li>Social media content & management tailored for medical & health brands</li>
+            <li>GoHighLevel (GHL) pipelines, calendars & automated patient/client follow-ups</li>
+            <li>Clear, empathetic communication that protects patient trust</li>
+            <li>Proactive coordination across remote workflows</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Sample Workflows</span>
+        <h2>Anonymized Workflow Demonstrations</h2>
+        <p>Illustrative sample breakdowns using placeholder/fictional data to protect patient and institutional confidentiality.</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('clinical', this)">1. Order Transcription & Billing</button>
+        <button class="tab-btn" onclick="showTab('accounting', this)">2. Accounting Ledger</button>
+        <button class="tab-btn" onclick="showTab('ghl', this)">3. SMM & GHL Pipeline</button>
+      </div>
+
+      <div id="clinical" class="sample-panel active">
+        <div class="sample-box blue-box">
+          <h4>Sample Order Intake (Anonymized Demo)</h4>
+          <p><strong>Case Ref:</strong> DEMO-042 · <strong>Setting:</strong> Outpatient / Clinic Follow-Up</p>
+          <p><strong>Order Note:</strong> Amoxicillin 500mg PO every 8 hours for 7 days; hydration & rest; return in 5 days or sooner if fever persists.</p>
+        </div>
+        <div class="sample-box">
+          <h4>Transcription & Billing Verification Checklist</h4>
+          <table>
+            <thead>
+              <tr><th>Step</th><th>Action</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Medication name, dose, route & frequency verified</td><td>Ready</td></tr>
+              <tr><td>2</td><td>Medication log & patient instructions formatted</td><td>Ready</td></tr>
+              <tr><td>3</td><td>Consultation & procedure charges matched for billing</td><td>Ready</td></tr>
+              <tr><td>4</td><td>5-day follow-up reminder queued</td><td>Ready</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="accounting" class="sample-panel">
+        <div class="sample-box">
+          <h4>Sample Institutional Ledger Summary (Demo Figures)</h4>
+          <table>
+            <thead>
+              <tr><th>Category</th><th>Recorded Amount</th><th>Check</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Tuition & Fee Collections</td><td>₱145,000.00</td><td>Logged</td></tr>
+              <tr><td>Supplies & Operating Expenses</td><td>(₱38,400.00)</td><td>Verified</td></tr>
+              <tr><td>Net Period Balance</td><td>₱106,600.00</td><td>Reconciled</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="sample-box blue-box">
+          <h4>Accounting Workflow Focus</h4>
+          <p>Structured entry tracking, receipt cross-checking, monthly balance summaries, and clean spreadsheet organization for school and small-business operations.</p>
+        </div>
+      </div>
+
+      <div id="ghl" class="sample-panel">
+        <div class="sample-box blue-box">
+          <h4>Social Media Content Concept</h4>
+          <p><strong>Topic:</strong> “When to Book a Telehealth Check vs. Urgent Care”</p>
+          <p>Educational carousel posts paired with clear calls-to-action that answer common questions and guide readers to book a consultation.</p>
+        </div>
+        <div class="sample-box">
+          <h4>GoHighLevel (GHL) Lead-to-Booking Flow</h4>
+          <p><strong>1.</strong> Social post / form inquiry captured in GHL pipeline<br>
+             <strong>2.</strong> Instant automated welcome message & booking link sent<br>
+             <strong>3.</strong> Appointment booked on calendar<br>
+             <strong>4.</strong> Automated reminders reduce no-shows</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials" class="alt-bg">
+    <div class="container two-col">
+      <div class="card">
+        <h3>Education, License & Certifications</h3>
+        <ul>
+          <li><strong>BSN – Cum Laude</strong> (2020–2024), Polytechnic College of Davao Del Sur, Inc.</li>
+          <li><strong>Registered Nurse</strong> — Professional Regulation Commission (2024)</li>
+          <li><strong>Basic Life Support–Advance Life Support</strong> Certification</li>
+          <li><strong>Lactation Management</strong> & <strong>Basic Trauma Training</strong> Certifications</li>
+          <li>Clinical rotations across SPMC, DSPH, MCDC, DDH, Sunga Hospital, MedCORE, Gonzales–Maranan Medical Center, South Davao Medical Specialists, and Kayden Blaise Birthing Home</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Core Skills & Tools</h3>
+        <div class="pill-list">
+          <span class="pill">Medical Executive Support</span>
+          <span class="pill">Order & Med Transcription</span>
+          <span class="pill">Medical Billing Workflows</span>
+          <span class="pill">Clinical Documentation</span>
+          <span class="pill blue">Patient Triage & Care</span>
+          <span class="pill blue">School Accounting</span>
+          <span class="pill blue">MS Word & Excel</span>
+          <span class="pill">Social Media Management</span>
+          <span class="pill">GoHighLevel (GHL)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-box">
+      <div>
+        <span class="section-tag" style="color:#d1fae5;">Get In Touch</span>
+        <h2 style="color:#ffffff; font-size:1.85rem;">Looking for a Medical Executive Assistant?</h2>
+        <p>Reach out directly by email or phone to discuss part-time or full-time remote executive assistance for your medical practice or healthcare business.</p>
+      </div>
+      <div class="contact-info">
+        <div><strong>Email:</strong> aballeshekhinah15@gmail.com</div>
+        <div><strong>Phone:</strong> 0916-398-8437</div>
+        <div><strong>Location:</strong> Digos City, Davao del Sur, Philippines</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Shekhinah Fernandez Aballe, RN · Medical Executive Assistant & Healthcare Operations Portfolio
+  </footer>
+
+  <script>
+    function showTab(tabId, btn) {
+      document.querySelectorAll('.sample-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
